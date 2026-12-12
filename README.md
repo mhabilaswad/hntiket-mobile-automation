@@ -1,49 +1,69 @@
-# HnTiket Mobile Automation Testing
+# HN Tiket - Mobile Automation Testing
 
-## By Muhammad Habil Aswad
+## Overview
 
-This project contains an automated UI test script developed using **Appium** and **Java**, aimed at testing the core functionalities of the `HnTiket` Android application.
+This repository contains an automated UI testing project for the HN Tiket Android application. It uses Appium and Java to automate user interactions and validate the application's core functionalities through predefined test scenarios.
 
-## 🎯 Purpose
+The project focuses on functional testing of common user workflows, including authentication, navigation, movie and event browsing, ticket booking, and profile management.
 
-This repository was created as a part of the final project for the **Software Quality** course. The objective is to implement and demonstrate automated functional testing of a mobile application, ensuring that various user scenarios can be reliably tested and validated.
+## Testing Scope
 
-## ✅ Features Tested
+The automation scripts cover the following functional test scenarios:
 
-The automation script covers the following test cases:
+| Module | Test Scenarios |
+|---|---|
+| App Navigation | Application launch and homepage navigation |
+| User Registration | Account registration using full name, phone number, and password |
+| User Authentication | Login with valid and invalid credentials |
+| Homepage | Scrolling and homepage interactions |
+| Movie Browsing | Opening movie details and returning to the homepage |
+| Event Browsing | Opening event details and returning to the homepage |
+| Event Booking | Entering user information, selecting a payment method, and confirming a booking |
+| User Profile | Accessing the user profile |
+| Booking Management | Cancelling an existing booking |
+| Logout | Ending the active user session |
 
-1. **App Navigation**
-   - Initial launch
-   - Home navigation
-2. **User Registration**
-   - Input full name, phone number, and password
-3. **User Authentication**
-   - Login with incorrect credentials
-   - Login with correct credentials
-4. **Homepage Interaction**
-   - Scroll up and down
-5. **Movie Browsing**
-   - View and back from movie detail pages
-6. **Event Browsing**
-   - View and back from event detail pages
-7. **Event Booking**
-   - Fill in user details
-   - Select payment method
-   - Confirm ticket purchase
-8. **User Profile**
-   - View profile
-9. **Booking Management**
-   - Cancel booking
-10. **Logout**
+## Technology Stack
 
-## 🧰 Technologies Used
+- **Programming Language:** Java
+- **Mobile Automation:** Appium
+- **Browser and UI Automation Framework:** Selenium WebDriver
+- **Android Automation:** AndroidDriver
 
-- Java
-- Appium
+## Project Structure
+
+```text
+hntiket-mobile-automation/
+│
+├── base.java       # Appium capabilities and driver configuration
+├── basics.java     # Automated functional test scenarios
+└── README.md
+```
+
+## Prerequisites
+
+- Java Development Kit (JDK)
+- Android Studio
+- Android SDK
+- Appium Server
+- Appium Java Client
 - Selenium WebDriver
-- AndroidDriver
+- Android emulator or physical Android device
+- HN Tiket Android application
 
-## 🗂️ Project Structure
+## Test Execution
 
-- `base.java` – Configuration for Appium capabilities and driver setup
-- `basics.java` – Main automation script containing all the test cases
+1. Set up the Java development environment.
+2. Install and configure Appium Server.
+3. Start an Android emulator or connect a physical device.
+4. Configure the Appium capabilities and device information in `base.java`.
+5. Ensure the HN Tiket application is installed on the device.
+6. Execute the automation scripts from the Java development environment.
+
+## Related Project
+
+**HN Tiket Android Application:** [Link to the HN Tiket repository]
+
+## Project Context
+
+Developed as a university project for the Software Quality course, focusing on automated functional testing and mobile application quality assurance.
